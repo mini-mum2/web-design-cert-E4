@@ -1,0 +1,158 @@
+@charset "utf-8";
+
+* {padding: 0; margin: 0; box-sizing: border-box;}
+a {text-decoration: inherit; color: inherit;}
+img {max-width: 100%;}
+ul {list-style: none;}
+html {background: #fff; color: #333;}
+
+/* style */
+#wrap {
+    width: 100%; height: 100%;
+}
+#wrap .container {
+    width: 100%; height: calc(100vh - 120px);
+    display: flex;
+}
+#wrap .container header {
+    width: 200px; height: 100%;
+    background: #cdf374;
+}
+#wrap .container header h1 {
+    display: flex; justify-content: center; align-items: center;
+    margin: 10px 0;
+}
+#wrap .container header h1 a {}
+#wrap .container header h1 a img {}
+#wrap .container header .gnb {
+    width: 200px; margin: 0 auto;
+}
+#wrap .container header .gnb > li {
+    position: relative;
+}
+#wrap .container header .gnb > li > a {
+    width: 200px; height: 50px;
+    display: flex; align-items: center;
+    padding-left: 20px;
+}
+#wrap .container header .gnb > li .lnb {
+    position: absolute; left: 200px; top: 0;
+    width: 180px;
+    opacity: 0; pointer-events: none;
+    transition: all 0.6s ease 0s;
+    background: #ecff8f;
+}
+#wrap .container header .gnb > li:hover ul {
+    opacity: 1; pointer-events: auto;
+}
+#wrap .container header .gnb li:hover > a {
+    background: rebeccapurple; color: #fff;
+}
+#wrap .container header .gnb > li .lnb li {}
+#wrap .container header .gnb > li .lnb li a {
+    width: 180px; height: 30px;
+    display: flex; align-items: center;
+    padding-left: 10px;
+}
+
+/* contents */
+.contents {
+    width: 400px; height: 100%;
+}
+.contents section {
+    padding: 20px;
+}
+.contents section.banner {
+    display: flex; justify-content: space-between; align-items: center;
+}
+.contents section.banner img {}
+.contents section.banner .txt {}
+.contents section.banner .txt h2 {}
+.contents section.banner .txt h2 p {}
+.contents section.notice {}
+.contents section.notice h2 {}
+.contents section.notice ul {}
+.contents section.notice ul li {
+    display: flex; justify-content: space-between; align-items: center;
+}
+.contents section.notice ul li a {}
+.contents section.notice ul li span {}
+.contents section.gallery {}
+.contents section.gallery > ul {
+    display: flex; gap: 10px; text-align: center;
+}
+.contents section.gallery > ul li {}
+.contents section.gallery > ul li a {}
+.contents section.gallery > ul li a img {}
+.contents section.direct {}
+.contents section.direct > ul {
+    display: flex; text-align: center; justify-content: space-between; align-items: center;
+}
+.contents section.direct > ul li {}
+.contents section.direct > ul li a {}
+.contents section.direct > ul li a img {}
+
+/* slide */
+.slide_wrap {
+    height: 100%; width: calc(100% - 600px);
+    overflow: hidden;
+}
+.slide_wrap .slide_wrapper {
+    display: flex;
+    width: 300%; height: 100%;
+    transition: all 0.6s ease 0s;
+}
+.slide_wrap .slide_wrapper .slide {
+    width: 33.333%; height: 100%;
+}
+.slide_wrap .slide_wrapper .slide img {
+    width: 100%; height: 100%; object-fit: cover;
+}
+
+/* footer */
+footer {
+    width: 100%; height: 120px;
+    background: #000; color: #fff;
+    display: flex; justify-content: space-between; align-items: center;
+}
+footer > h1 {}
+footer > h1 a {}
+footer > h1 a img {}
+footer > .f_box {}
+footer > .f_box > ul {
+    display: flex; gap: 20px;
+}
+footer > .f_box > ul li {}
+footer > .f_box > ul li a {
+    text-decoration: underline;
+}
+footer > .copy {}
+footer > form {}
+
+/* popup */
+.popup {
+    position: fixed; left: 50%; top: 50%;
+    transform: translate(-50%,-50%);
+    background: #fff; border: 1px solid #000;
+    padding: 20px; z-index: 2;
+    width: 500px; height: 250px;
+    display: none; 
+}
+.popup.active {
+    display: block;
+}
+.popup > h2 {}
+.popup > p {}
+.popup > #close {
+    position: absolute; right: 25px; bottom: 25px;
+    padding: 10px 20px; cursor: pointer;
+}
+.modal {
+    background: #000; opacity: 0.8;
+    position: fixed; left: 0; top: 0;
+    width: 100%; height: 100%; z-index: 1;
+    display: none;
+}
+.modal.active {
+    display: block;
+}
